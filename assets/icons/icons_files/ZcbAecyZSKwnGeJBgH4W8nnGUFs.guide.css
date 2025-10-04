@@ -1,0 +1,43 @@
+#pendo-g-Y8-B29BKT2yf6yu8Dt8iNTI5SQM {
+  /* removed at the request of Jean
+
+._pendo-row > div:nth-child(1) ._pendo-button {
+    border: none !important;
+    box-shadow: none !important;
+    color: #999999 !important;
+    &:hover {
+        border: none !important;
+		box-shadow: none !important;
+		background: #FFFFFF !important;
+        color: #777777 !important;
+    }
+}
+*/
+}
+#pendo-g-Y8-B29BKT2yf6yu8Dt8iNTI5SQM ._pendo-image {
+  border-top-left-radius: 8px !important;
+  border-top-right-radius: 8px !important;
+  width: 100% !important;
+}
+#pendo-g-Y8-B29BKT2yf6yu8Dt8iNTI5SQM ._pendo-close-guide:hover {
+  background: rgba(255, 255, 255, 0) !important;
+  font-weight: 500 !important;
+  width: 24px !important;
+  cursor: pointer;
+}
+#pendo-g-Y8-B29BKT2yf6yu8Dt8iNTI5SQM ._pendo-close-guide {
+  background: rgba(255, 255, 255, 0) !important;
+  font-weight: 500 !important;
+  width: 24px !important;
+}
+#pendo-g-Y8-B29BKT2yf6yu8Dt8iNTI5SQM ._pendo-button {
+  cursor: pointer;
+  box-shadow: inset -1px 1px 0 0 rgba(255, 255, 255, 0) !important;
+}
+#pendo-g-Y8-B29BKT2yf6yu8Dt8iNTI5SQM ._pendo-button:hover {
+  border: 1px solid transparent !important;
+  box-shadow: inset -1px 1px 0 0 rgba(255, 255, 255, 0) !important;
+}
+#pendo-g-Y8-B29BKT2yf6yu8Dt8iNTI5SQM #pendo-button-23c8a3b2 {
+  border: 1px solid transparent !important;
+}

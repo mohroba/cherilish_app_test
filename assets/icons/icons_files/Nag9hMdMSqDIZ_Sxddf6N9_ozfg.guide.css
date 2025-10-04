@@ -1,0 +1,62 @@
+#pendo-g-3ZWKxs966P2beRM5PFBqKqSSqsk ._pendo-image {
+  border-top-left-radius: 8px !important;
+  border-top-right-radius: 8px !important;
+  width: 100% !important;
+}
+#pendo-g-3ZWKxs966P2beRM5PFBqKqSSqsk ._pendo-close-guide:hover {
+  background: rgba(255, 255, 255, 0) !important;
+  font-weight: 500 !important;
+  width: 24px !important;
+  cursor: pointer;
+}
+#pendo-g-3ZWKxs966P2beRM5PFBqKqSSqsk ._pendo-close-guide {
+  background: rgba(255, 255, 255, 0) !important;
+  font-weight: 500 !important;
+  width: 24px !important;
+}
+#pendo-g-3ZWKxs966P2beRM5PFBqKqSSqsk .app-ringcentral {
+  display: flex;
+  justify-content: center;
+}
+#pendo-g-3ZWKxs966P2beRM5PFBqKqSSqsk .app-ringcentral__button,
+#pendo-g-3ZWKxs966P2beRM5PFBqKqSSqsk .app-ringcentral__link {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1;
+  text-align: center;
+  text-transform: none;
+  text-decoration: none;
+  padding: 9px 20px;
+  border: 1px solid transparent !important;
+  border-radius: 4px;
+  box-shadow: inset -1px 1px 0 0 rgba(255, 255, 255, 0);
+  cursor: pointer;
+}
+#pendo-g-3ZWKxs966P2beRM5PFBqKqSSqsk .app-ringcentral__button:hover,
+#pendo-g-3ZWKxs966P2beRM5PFBqKqSSqsk .app-ringcentral__link:hover {
+  border: 1px solid rgba(6, 132, 189, 0.11) !important;
+  background: #E1F4FD !important;
+  box-shadow: inset -1px 1px 0 0 rgba(255, 255, 255, 0) !important;
+}
+#pendo-g-3ZWKxs966P2beRM5PFBqKqSSqsk .app-ringcentral__button {
+  color: #8a8f91;
+  background-color: #ffffff;
+  margin: 0;
+  border: 1px solid transparent !important;
+  color: #4475fd;
+}
+#pendo-g-3ZWKxs966P2beRM5PFBqKqSSqsk .app-ringcentral__button:hover {
+  border: 1px solid transparent !important;
+  background: #e8eeff !important;
+}
+#pendo-g-3ZWKxs966P2beRM5PFBqKqSSqsk .app-ringcentral__link {
+  color: #ffffff;
+  background-color: #066fac;
+  margin-left: 8px;
+  border: 1px solid #4475fd;
+}
+#pendo-g-3ZWKxs966P2beRM5PFBqKqSSqsk .app-ringcentral__link:hover {
+  border: 1px solid transparent !important;
+  background: #0080bb !important;
+}

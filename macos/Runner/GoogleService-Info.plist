@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>API_KEY</key>
+	<string>AIzaSyACcFzp-XQunCtFqprgnbmAt7d9JvUF9x8</string>
+	<key>GCM_SENDER_ID</key>
+	<string>884540810664</string>
+	<key>PLIST_VERSION</key>
+	<string>1</string>
+	<key>BUNDLE_ID</key>
+	<string>com.app.cherlish.RunnerTests</string>
+	<key>PROJECT_ID</key>
+	<string>cherlish-c34a7</string>
+	<key>STORAGE_BUCKET</key>
+	<string>cherlish-c34a7.appspot.com</string>
+	<key>IS_ADS_ENABLED</key>
+	<false></false>
+	<key>IS_ANALYTICS_ENABLED</key>
+	<false></false>
+	<key>IS_APPINVITE_ENABLED</key>
+	<true></true>
+	<key>IS_GCM_ENABLED</key>
+	<true></true>
+	<key>IS_SIGNIN_ENABLED</key>
+	<true></true>
+	<key>GOOGLE_APP_ID</key>
+	<string>1:884540810664:ios:f9bdcec23d945cdf94699d</string>
+</dict>
+</plist>

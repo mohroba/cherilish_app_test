@@ -1,0 +1,38 @@
+allprojects {
+    repositories {
+        google()
+        mavenCentral()
+    }
+}
+
+rootProject.buildDir = '../build'
+
+subprojects {
+    project.buildDir = "${rootProject.buildDir}/${project.name}"
+}
+subprojects {
+    project.evaluationDependsOn(':app')
+}
+
+subprojects { proj ->
+    proj.plugins.withId("com.android.library") {
+        def androidExt = proj.extensions.findByName("android")
+        if (androidExt != null && androidExt.hasProperty("namespace")) {
+            def currentNamespace = androidExt.namespace
+            if (currentNamespace == null || currentNamespace.toString().trim().isEmpty()) {
+                def manifestFile = proj.file("src/main/AndroidManifest.xml")
+                if (manifestFile.exists()) {
+                    def matcher = manifestFile.getText('UTF-8') =~ /package="([^"]+)"/
+                    if (matcher.find()) {
+                        androidExt.namespace = matcher.group(1)
+                        proj.logger.lifecycle("Auto-applied namespace '${androidExt.namespace}' for ${proj.path}")
+                    }
+                }
+            }
+        }
+    }
+}
+
+tasks.register("clean", Delete) {
+    delete rootProject.buildDir
+}

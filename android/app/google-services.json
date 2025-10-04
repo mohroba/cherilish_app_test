@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "505814069996",
+    "project_id": "cherlish-bc8b0",
+    "storage_bucket": "cherlish-bc8b0.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:505814069996:android:6ed952c4ca8af8a19aabc9",
+        "android_client_info": {
+          "package_name": "com.app.cherlish"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBaVSHbz0DDH_yEpPx1Q66ASQhq30cEQws"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

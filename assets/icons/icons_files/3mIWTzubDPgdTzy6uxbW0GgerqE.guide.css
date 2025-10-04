@@ -1,0 +1,31 @@
+#pendo-g-IVB5B-WLrM21nOKD3UB-E0I2128 {
+  /*
+._pendo-button {
+    cursor: pointer;
+    border: 1px solid rgba(6, 132, 189, 0.11) !important;
+    box-shadow: inset -1px 1px 0 0 rgba(255, 255, 255, 0) !important;
+ 
+}*/
+}
+#pendo-g-IVB5B-WLrM21nOKD3UB-E0I2128 ._pendo-image {
+  display: inline-block !important;
+  width: 30px !important;
+  height: 30px !important;
+}
+#pendo-g-IVB5B-WLrM21nOKD3UB-E0I2128 ._pendo-text-title {
+  display: inline-block !important;
+  position: absolute !important;
+  left: 68px !important;
+  top: 24px !important;
+}
+#pendo-g-IVB5B-WLrM21nOKD3UB-E0I2128 ._pendo-close-guide:hover {
+  background: #FFFFFF !important;
+  font-weight: 500 !important;
+  width: 24px !important;
+  cursor: pointer;
+}
+#pendo-g-IVB5B-WLrM21nOKD3UB-E0I2128 ._pendo-close-guide {
+  background: #FFFFFF !important;
+  font-weight: 500 !important;
+  width: 24px !important;
+}
